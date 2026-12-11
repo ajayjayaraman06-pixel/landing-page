@@ -2,6 +2,17 @@
 
 A single-page static website for **Prodesk IT**, a digital growth studio. It is built with HTML (`index.html`), compiled Tailwind CSS v4 (`input.css` → `output.css`), and vanilla JavaScript (`script.js`), with no backend or database.
 
+## Screenshots
+
+### Desktop (Light Mode)
+![Desktop Light Mode](screenshots/desktop-light.png)
+
+### Desktop (Dark Mode)
+![Desktop Dark Mode](screenshots/desktop-dark.png)
+
+### Mobile View
+![Mobile View](screenshots/mobile.png)
+
 ---
 
 ## What Is Inside the Application
@@ -65,7 +76,8 @@ A single-page static website for **Prodesk IT**, a digital growth studio. It is 
 | `package-lock.json` | Locked npm dependency tree for `@tailwindcss/cli` and `tailwindcss` |
 | `.gitignore` | Ignores `node_modules/` |
 | `Readme.md` | Application documentation (this file) |
-| `prompt.md` | Reusable build specification prompt describing how to recreate the app |
+| `prompt.md` | Developer workflow prompts used across the project |
+| `screenshots/` | Rendered desktop (light/dark) and mobile screenshots |
 | `.vscode/` | Local VS Code Live Server and Chrome launch settings |
 
 ---
