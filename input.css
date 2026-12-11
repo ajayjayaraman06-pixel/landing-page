@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(body.dark, body.dark *));
+
+@theme {
+    --color-primary: #6854e8;
+    --color-secondary: #ff9b54;
+    --color-dark: #202039;
+    --color-light: #f7f7fc;
+    --color-muted: #66667a;
+}
+
+@layer base {
+    section {
+        scroll-margin-top: 5rem;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+        outline: 3px solid var(--color-secondary);
+        outline-offset: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            scroll-behavior: auto !important;
+            transition-duration: 0.01ms !important;
+            animation-duration: 0.01ms !important;
+        }
+    }
+}
+

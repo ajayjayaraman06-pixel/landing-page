@@ -1,39 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prodesk IT is a digital growth studio building modern websites, SEO, and digital marketing solutions.">
 
     <title>Prodesk IT | Digital Growth Studio</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236854e8'/><text x='16' y='22' font-family='Arial' font-size='18' font-weight='bold' fill='white' text-anchor='middle'>P</text></svg>">
+    <link rel="stylesheet" href="output.css">
 </head>
 
-<body>
+<body class="font-[Arial,sans-serif] bg-white text-dark transition-colors duration-300 dark:bg-[#17172b] dark:text-white">
 
     <!-- NAVIGATION BAR -->
-    <header>
+    <header class="w-full sticky top-0 z-[1000] bg-white/85 backdrop-blur-md shadow-[0_2px_12px_rgba(0,0,0,0.04)] dark:bg-[#22223a]/[0.88]">
 
-        <nav class="navbar">
+        <nav class="max-w-[1200px] mx-auto px-5 py-[18px] flex flex-wrap min-[769px]:flex-nowrap justify-between items-center">
 
-            <div class="logo">
-                Prodesk<span>IT.</span>
+            <div class="order-1 text-[23px] min-[401px]:text-[27px] font-bold">
+                Prodesk<span class="text-primary dark:text-[#a99cff]">IT.</span>
             </div>
 
-            <ul class="nav-links" id="navLinks">
+            <ul class="nav-links order-3 hidden [&.active]:flex flex-col items-center w-full basis-full text-center gap-5 py-5 m-0 list-none min-[769px]:order-2 min-[769px]:flex min-[769px]:flex-row min-[769px]:w-auto min-[769px]:basis-auto min-[769px]:justify-end min-[769px]:gap-[35px] min-[769px]:py-0 min-[769px]:ml-auto min-[769px]:mr-[30px]" id="navLinks">
 
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a class="no-underline text-dark text-[15px] transition-colors duration-300 hover:text-primary dark:text-white dark:hover:text-[#a99cff]" href="#home">Home</a></li>
+                <li><a class="no-underline text-dark text-[15px] transition-colors duration-300 hover:text-primary dark:text-white dark:hover:text-[#a99cff]" href="#about">About</a></li>
+                <li><a class="no-underline text-dark text-[15px] transition-colors duration-300 hover:text-primary dark:text-white dark:hover:text-[#a99cff]" href="#services">Services</a></li>
+                <li><a class="no-underline text-dark text-[15px] transition-colors duration-300 hover:text-primary dark:text-white dark:hover:text-[#a99cff]" href="#contact">Contact</a></li>
 
             </ul>
 
-            <div class="nav-actions">
+            <div class="order-2 min-[769px]:order-3 ml-auto min-[769px]:ml-0 flex items-center gap-[10px] min-[401px]:gap-[15px]">
 
                 <!-- DARK / LIGHT MODE BUTTON -->
-                <button class="theme-button" id="themeButton"
+                <button class="border-0 cursor-pointer bg-[#eeeaff] p-[10px] rounded-full text-[18px] leading-none dark:bg-[#383852]" id="themeButton"
                     type="button"
                     aria-label="Switch to dark mode">
 
@@ -42,7 +44,7 @@
                 </button>
 
                 <!-- MOBILE MENU BUTTON -->
-                <button class="menu-button" id="menuButton"
+                <button class="border-0 cursor-pointer bg-transparent text-[27px] leading-none text-dark dark:text-white min-[769px]:hidden" id="menuButton"
                     type="button"
                     aria-label="Toggle navigation menu"
                     aria-expanded="false"
@@ -59,152 +61,163 @@
     </header>
 
 
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
+    <main>
 
-        <div class="hero-content">
+        <!-- HERO SECTION -->
+        <section class="min-h-[450px] min-[769px]:min-h-[550px] flex items-center justify-center text-center px-5 py-[70px] bg-gradient-to-br from-[#f0edff] to-[#fff3e9] dark:from-[#242442] dark:to-[#34283f]" id="home">
 
-            <p class="tagline">WELCOME TO PRODESK IT</p>
+            <div class="max-w-[750px]">
 
-            <h1>
-                We Build Digital
-                <span>Experiences.</span>
-            </h1>
+                <p class="text-primary dark:text-[#a99cff] text-[13px] font-bold tracking-[2px] mb-[18px]">WELCOME TO PRODESK IT</p>
 
-            <p class="hero-description">
+                <h1 class="text-[32px] min-[401px]:text-[38px] min-[769px]:text-[58px] font-bold leading-[1.15] mb-[22px]">
+                    We Build Digital
+                    <span class="text-primary dark:text-[#a99cff]">Experiences.</span>
+                </h1>
 
-                We help businesses grow through creative design,
-                smart technology and powerful digital marketing.
+                <p class="text-muted text-[15px] min-[769px]:text-[17px] leading-[1.8] mb-[30px] dark:text-[#ccccdc]">
+
+                    We help businesses grow through creative design,
+                    smart technology and powerful digital marketing.
+
+                </p>
+
+                <a href="#contact" class="inline-block bg-primary text-white px-[30px] py-[15px] rounded-[8px] no-underline font-bold transition duration-300 hover:bg-secondary hover:text-dark hover:-translate-y-1 hover:scale-[1.03]">
+                    Get Started →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="px-5 py-[85px] text-center max-w-[850px] mx-auto" id="about">
+
+            <p class="text-primary dark:text-[#a99cff] text-[13px] font-bold tracking-[2px] mb-[18px]">WHO WE ARE</p>
+
+            <h2 class="text-[28px] min-[769px]:text-[36px] font-bold mb-5">Turning Ideas Into Digital Growth</h2>
+
+            <p class="text-muted leading-[1.8] text-base dark:text-[#ccccdc]">
+
+                Prodesk IT helps businesses build their digital presence
+                through modern websites, search engine optimization
+                and creative marketing solutions.
 
             </p>
 
-            <a href="#contact" class="primary-button">
-                Get Started →
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+        <section class="px-5 py-[85px] bg-light text-center dark:bg-[#22223a]" id="services">
+
+            <p class="text-primary dark:text-[#a99cff] text-[13px] font-bold tracking-[2px] mb-[18px]">WHAT WE DO</p>
+
+            <h2 class="text-[28px] min-[769px]:text-[36px] font-bold mb-5">Our Services</h2>
+
+            <div class="max-w-[1100px] mt-[45px] mx-auto grid grid-cols-1 min-[769px]:grid-cols-3 gap-[25px]">
+
+
+                <!-- SERVICE 1 -->
+                <div class="bg-white px-[25px] py-[35px] rounded-[15px] shadow-[0_5px_20px_rgba(0,0,0,0.05)] transition-[transform,box-shadow] duration-300 hover:-translate-y-2 hover:shadow-[0_12px_25px_rgba(104,84,232,0.15)] dark:bg-[#30304b] dark:text-white">
+
+                    <div class="w-[55px] h-[55px] mx-auto mb-5 bg-[#eeeaff] text-primary rounded-[12px] flex justify-center items-center text-[27px]" aria-hidden="true">⌕</div>
+
+                    <h3 class="mb-[15px] text-[20px] font-bold">SEO Optimization</h3>
+
+                    <p class="text-muted leading-[1.7] text-[14px] dark:text-[#ccccdc]">
+
+                        Improve your website visibility and reach
+                        more customers through search engines.
+
+                    </p>
+
+                </div>
+
+
+                <!-- SERVICE 2 -->
+                <div class="bg-white px-[25px] py-[35px] rounded-[15px] shadow-[0_5px_20px_rgba(0,0,0,0.05)] transition-[transform,box-shadow] duration-300 hover:-translate-y-2 hover:shadow-[0_12px_25px_rgba(104,84,232,0.15)] dark:bg-[#30304b] dark:text-white">
+
+                    <div class="w-[55px] h-[55px] mx-auto mb-5 bg-[#eeeaff] text-primary rounded-[12px] flex justify-center items-center text-[27px]" aria-hidden="true">⌘</div>
+
+                    <h3 class="mb-[15px] text-[20px] font-bold">Web Development</h3>
+
+                    <p class="text-muted leading-[1.7] text-[14px] dark:text-[#ccccdc]">
+
+                        Build responsive and user-friendly websites
+                        that represent your business.
+
+                    </p>
+
+                </div>
+
+
+                <!-- SERVICE 3 -->
+                <div class="bg-white px-[25px] py-[35px] rounded-[15px] shadow-[0_5px_20px_rgba(0,0,0,0.05)] transition-[transform,box-shadow] duration-300 hover:-translate-y-2 hover:shadow-[0_12px_25px_rgba(104,84,232,0.15)] dark:bg-[#30304b] dark:text-white">
+
+                    <div class="w-[55px] h-[55px] mx-auto mb-5 bg-[#eeeaff] text-primary rounded-[12px] flex justify-center items-center text-[27px]" aria-hidden="true">↗</div>
+
+                    <h3 class="mb-[15px] text-[20px] font-bold">Digital Marketing</h3>
+
+                    <p class="text-muted leading-[1.7] text-[14px] dark:text-[#ccccdc]">
+
+                        Grow your brand with creative campaigns
+                        and effective digital strategies.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="text-center px-5 py-[85px]" id="contact">
+
+            <p class="text-primary dark:text-[#a99cff] text-[13px] font-bold tracking-[2px] mb-[18px]">LET'S CONNECT</p>
+
+            <h2 class="text-[28px] min-[769px]:text-[36px] font-bold mb-5">Ready to Grow Your Business?</h2>
+
+            <p class="text-muted mb-[28px] leading-[1.7] dark:text-[#ccccdc]">Let's create something amazing together.</p>
+
+            <a href="mailto:hello@prodeskit.com" class="inline-block bg-primary text-white px-[30px] py-[15px] rounded-[8px] no-underline font-bold transition duration-300 hover:bg-secondary hover:text-dark hover:-translate-y-1 hover:scale-[1.03]">
+                Contact Us →
             </a>
 
-        </div>
+        </section>
 
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section class="about" id="about">
-
-        <p class="section-label">WHO WE ARE</p>
-
-        <h2>Turning Ideas Into Digital Growth</h2>
-
-        <p>
-
-            Prodesk IT helps businesses build their digital presence
-            through modern websites, search engine optimization
-            and creative marketing solutions.
-
-        </p>
-
-    </section>
-
-
-    <!-- SERVICES SECTION -->
-    <section class="services" id="services">
-
-        <p class="section-label">WHAT WE DO</p>
-
-        <h2>Our Services</h2>
-
-        <div class="service-container">
-
-
-            <!-- SERVICE 1 -->
-            <div class="service-card">
-
-                <div class="service-icon">⌕</div>
-
-                <h3>SEO Optimization</h3>
-
-                <p>
-
-                    Improve your website visibility and reach
-                    more customers through search engines.
-
-                </p>
-
-            </div>
-
-
-            <!-- SERVICE 2 -->
-            <div class="service-card">
-
-                <div class="service-icon">⌘</div>
-
-                <h3>Web Development</h3>
-
-                <p>
-
-                    Build responsive and user-friendly websites
-                    that represent your business.
-
-                </p>
-
-            </div>
-
-
-            <!-- SERVICE 3 -->
-            <div class="service-card">
-
-                <div class="service-icon">↗</div>
-
-                <h3>Digital Marketing</h3>
-
-                <p>
-
-                    Grow your brand with creative campaigns
-                    and effective digital strategies.
-
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-    <section class="contact" id="contact">
-
-        <p class="section-label">LET'S CONNECT</p>
-
-        <h2>Ready to Grow Your Business?</h2>
-
-        <p>Let's create something amazing together.</p>
-
-        <a href="mailto:hello@prodeskit.com" class="primary-button">
-            Contact Us →
-        </a>
-
-    </section>
+    </main>
 
 
     <!-- FOOTER -->
-    <footer>
+    <footer class="bg-dark text-white px-5 py-[35px] flex flex-col min-[769px]:flex-row justify-around items-center text-center min-[769px]:text-left flex-wrap gap-5">
 
-        <div class="footer-logo">
-            Prodesk<span>IT.</span>
+        <div class="text-[27px] font-bold">
+            Prodesk<span class="text-primary dark:text-[#a99cff]">IT.</span>
         </div>
 
-        <p>© 2026 Prodesk IT. All Rights Reserved.</p>
+        <p class="text-[14px] text-[#ccccdc]">© 2026 Prodesk IT. All Rights Reserved.</p>
 
-        <div class="social-links">
+        <!-- shortcut: placeholder platform homepages until official Prodesk IT social URLs are provided -->
+        <div class="flex gap-[15px]">
 
-            <a href="https://www.linkedin.com/"
-                aria-label="LinkedIn">in</a>
+            <a class="w-[35px] h-[35px] bg-[#383852] text-white no-underline rounded-full flex justify-center items-center transition duration-300 hover:bg-primary hover:-translate-y-[3px]" href="https://www.linkedin.com/"
+                target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5A2.02 2.02 0 1 0 5.25 7.54 2.02 2.02 0 0 0 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/></svg>
+            </a>
 
-            <a href="https://www.instagram.com/"
-                aria-label="Instagram">ig</a>
+            <a class="w-[35px] h-[35px] bg-[#383852] text-white no-underline rounded-full flex justify-center items-center transition duration-300 hover:bg-primary hover:-translate-y-[3px]" href="https://www.instagram.com/"
+                target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.75 2H16.25C19.42 2 22 4.58 22 7.75V16.25C22 19.42 19.42 22 16.25 22H7.75C4.58 22 2 19.42 2 16.25V7.75C2 4.58 4.58 2 7.75 2ZM16.25 4H7.75C5.68 4 4 5.68 4 7.75V16.25C4 18.32 5.68 20 7.75 20H16.25C18.32 20 20 18.32 20 16.25V7.75C20 5.68 18.32 4 16.25 4ZM12 7A5 5 0 1 1 7 12 5 5 0 0 1 12 7ZM12 9A3 3 0 1 0 15 12 3 3 0 0 0 12 9ZM17.5 6.25A1.25 1.25 0 1 1 16.25 7.5 1.25 1.25 0 0 1 17.5 6.25Z"/></svg>
+            </a>
 
-            <a href="https://www.facebook.com/"
-                aria-label="Facebook">f</a>
+            <a class="w-[35px] h-[35px] bg-[#383852] text-white no-underline rounded-full flex justify-center items-center transition duration-300 hover:bg-primary hover:-translate-y-[3px]" href="https://www.facebook.com/"
+                target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22V13.25H16.44L16.88 9.84H13.5V7.66C13.5 6.67 13.78 6 15.19 6H17V2.95C16.69 2.91 15.61 2.81 14.37 2.81C11.77 2.81 10 4.4 10 7.31V9.84H7.06V13.25H10V22H13.5Z"/></svg>
+            </a>
 
         </div>
 
