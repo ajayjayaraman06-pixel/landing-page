@@ -16,7 +16,7 @@ menuButton.addEventListener("click", function () {
 });
 
 navLinks.addEventListener("click", function (event) {
-    if (event.target.closest("a")) setMenuOpen(false);
+    if (event.target.closest("[data-target]")) setMenuOpen(false);
 });
 
 document.addEventListener("keydown", function (event) {
@@ -27,6 +27,11 @@ document.addEventListener("keydown", function (event) {
 });
 
 document.addEventListener("click", function (event) {
+    const trigger = event.target.closest("[data-target]");
+    if (trigger) {
+        const target = document.getElementById(trigger.dataset.target);
+        if (target) target.scrollIntoView();
+    }
     if (navLinks.classList.contains("active") && !header.contains(event.target)) {
         setMenuOpen(false);
     }

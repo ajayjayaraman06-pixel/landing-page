@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "tailwindcss -i input.css -o output.css --minify",
+    "build": "node -e 'const fs=require(\"fs\"),{execSync}=require(\"child_process\"),f=\"index.html\",h=fs.readFileSync(f,\"utf8\"),r=/<style id=\"tw\">[\\s\\S]*?<\\/style>/;if(!r.test(h))throw new Error(\"Missing <style id=tw>\");fs.writeFileSync(f,h.replace(r,\"<style id=\\\"tw\\\"></style>\"));try{execSync(\"tailwindcss -i input.css -o output.css --minify\",{stdio:\"inherit\"});const css=fs.readFileSync(\"output.css\",\"utf8\").trim();fs.writeFileSync(f,h.replace(r,()=>`<style id=\"tw\">${css}</style>`))}catch(e){fs.writeFileSync(f,h);throw e}'",
     "watch": "tailwindcss -i input.css -o output.css --watch"
   },
   "devDependencies": {

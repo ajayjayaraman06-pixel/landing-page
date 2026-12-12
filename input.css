@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@source not "*.md";
 
 @custom-variant dark (&:where(body.dark, body.dark *));
 
